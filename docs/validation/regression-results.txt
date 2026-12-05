@@ -1,0 +1,45 @@
+test_answer_engine_unchanged (test_release.PackageTests.test_answer_engine_unchanged) ... ok
+test_every_replacement_preserves_context (test_release.PackageTests.test_every_replacement_preserves_context) ... ok
+test_existing_updater_verifies_release (test_release.PackageTests.test_existing_updater_verifies_release) ... ok
+test_original_payload_matches_supplied_manifest (test_release.PackageTests.test_original_payload_matches_supplied_manifest) ... ok
+test_remote_updater_preserved (test_release.PackageTests.test_remote_updater_preserved) ... ok
+test_all_fifteen_slots_and_region_order (test_release.ProxyTests.test_all_fifteen_slots_and_region_order) ... ok
+test_bulk_close_is_bounded_and_concurrent (test_release.ProxyTests.test_bulk_close_is_bounded_and_concurrent) ... ok
+test_certificate_bypass_exact_origin (test_release.ProxyTests.test_certificate_bypass_exact_origin) ... ok
+test_certificate_bypass_migration_and_opt_out (test_release.ProxyTests.test_certificate_bypass_migration_and_opt_out) ... ok
+test_certificate_bypass_opt_out_skips_cdp (test_release.ProxyTests.test_certificate_bypass_opt_out_skips_cdp) ... ok
+test_corrupt_configuration_cannot_silently_go_direct (test_release.ProxyTests.test_corrupt_configuration_cannot_silently_go_direct) ... ok
+test_country_validation (test_release.ProxyTests.test_country_validation) ... ok
+test_dpapi_round_trip (test_release.ProxyTests.test_dpapi_round_trip) ... ok
+test_failure_closes_context_without_fallback (test_release.ProxyTests.test_failure_closes_context_without_fallback) ... ok
+test_group_helper_cache_does_not_keep_browser_alive (test_release.ProxyTests.test_group_helper_cache_does_not_keep_browser_alive) ... ok
+test_invalid_endpoints (test_release.ProxyTests.test_invalid_endpoints) ... ok
+test_legacy_pool_migration_preserves_user_endpoints_and_mode (test_release.ProxyTests.test_legacy_pool_migration_preserves_user_endpoints_and_mode) ... ok
+test_log_redaction (test_release.ProxyTests.test_log_redaction) ... ok
+test_missing_primary_browser_has_actionable_error (test_release.ProxyTests.test_missing_primary_browser_has_actionable_error) ... ok
+test_paused_context_blocks_operations (test_release.ProxyTests.test_paused_context_blocks_operations) ... ok
+test_protocols (test_release.ProxyTests.test_protocols) ... ok
+test_same_has_no_validation_or_proxy (test_release.ProxyTests.test_same_has_no_validation_or_proxy) ... ok
+test_site_redirect_or_rejection_is_not_verified (test_release.ProxyTests.test_site_redirect_or_rejection_is_not_verified) ... ok
+test_template_and_migration (test_release.ProxyTests.test_template_and_migration) ... ok
+test_valid_india_exit_does_not_override_site_certificate_failure (test_release.ProxyTests.test_valid_india_exit_does_not_override_site_certificate_failure) ... ok
+test_closed_page_does_not_leak (test_release.RecoveryTests.test_closed_page_does_not_leak) ... ok
+test_completed_phase_allows_monitor_detected_relogin (test_release.RecoveryTests.test_completed_phase_allows_monitor_detected_relogin) ... ok
+test_friend_requires_authenticated_pair (test_release.RecoveryTests.test_friend_requires_authenticated_pair) ... ok
+test_full_recovery_preparation_shares_deadline (test_release.RecoveryTests.test_full_recovery_preparation_shares_deadline) ... ok
+test_nested_recovery_respects_parent_pause_owner (test_release.RecoveryTests.test_nested_recovery_respects_parent_pause_owner) ... ok
+test_new_legitimate_relogin_rearms_completed_phase_only (test_release.RecoveryTests.test_new_legitimate_relogin_rearms_completed_phase_only) ... ok
+test_only_pending_start_step_runs (test_release.RecoveryTests.test_only_pending_start_step_runs) ... ok
+test_shared_deadline_cancels_slow_tab (test_release.RecoveryTests.test_shared_deadline_cancels_slow_tab) ... ok
+test_subjects_are_independent (test_release.RecoveryTests.test_subjects_are_independent) ... ok
+test_successful_subject_survives_other_tab_timeout (test_release.RecoveryTests.test_successful_subject_survives_other_tab_timeout) ... ok
+test_unknown_never_marked_ready (test_release.RecoveryTests.test_unknown_never_marked_ready) ... ok
+test_verified_tabs_never_requeried (test_release.RecoveryTests.test_verified_tabs_never_requeried) ... ok
+test_automatic_report_cannot_upload (test_release.ReportingTests.test_automatic_report_cannot_upload) ... ok
+test_old_internal_spool_is_not_uploaded_but_manual_is (test_release.ReportingTests.test_old_internal_spool_is_not_uploaded_but_manual_is) ... ok
+test_queue_rejects_nonmanual (test_release.ReportingTests.test_queue_rejects_nonmanual) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 8.886s
+
+OK

@@ -1,0 +1,61 @@
+MINDSPARK BOT v1.2.9 - AUTOMATIC CERTIFICATE BYPASS
+26 November 2026 - local package, not published or installed
+
+- Automatic Mindspark certificate bypass
+- Separate proxy group windows
+- Proxy retained during recovery
+- Site specific bypass setting
+- All answering handlers unchanged
+
+The user-requested exception is enabled by default for exactly
+https://learn.mindspark.in:443. Normal tabs, reloads, replacement tabs and the
+Mindspark preflight check automatically continue past certificate errors there.
+IP verification and other origins retain certificate validation. No global TLS
+ignore option or trusted-root installation is used. Certificate exceptions mean
+the browser cannot authenticate that site's server on the affected connection.
+
+Settings > Proxy settings > Automatic Mindspark certificate bypass can turn it
+off. Save while the bot is stopped, then restart. Existing explicit opt-outs are
+preserved. Validation reports CERTIFICATE_BYPASSED when the exception was used;
+other connection failures still pause the original proxy context.
+The handler reacts to certificate events only; it adds no polling timers.
+
+PREVIOUS BUILD FEATURES
+
+MINDSPARK BOT v1.2.7 - INDIA 15 / STICKY PROXY GROUPS
+25 November 2026 - local update package, not published or installed
+
+This build adds all fifteen requested Indian proxy endpoints, including ten
+SOCKS4 entries, to the existing v1.2.7 candidate. Runtime validation remains
+required. The initial mode is Same; choose Multiple to activate the pool.
+
+Native Chromium tab groups contain up to three tabs and show P1-P15 for the
+assigned proxy slot, or P0 for direct tabs. Contexts share browser processes.
+Reloads and all tab replacement paths retain their original proxy. Whole-batch
+Internet Down recovery also preserves account-to-context bindings after all old
+tabs close, including reordered subsets. Failed proxies stay paused.
+
+AUDIT / RESOURCE CHANGES
+- Fixed an undefined exception variable in the missing-primary-browser path.
+- Propagated proxy validation failures in Chromium profile mode instead of
+  treating them as a partial browser-capacity success.
+- Weak browser references prevent the tab-group cache retaining closed browsers.
+- Bulk tab closure now uses bounded batches of four, matching the existing
+  intention to prevent one slow renderer delaying every subsequent close.
+- Grouping is performed at tab allocation/replacement; there is no polling,
+  recurring tab sweep, background extension worker, or separate routing service.
+
+Existing lightweight v1.2.7 changes remain: fixed palette, removed decorative
+animations/blurred backdrops, six-tab default, bounded GUI log backlog, unchanged
+pairing-state redraw suppression, weak page tracking, bounded recovery, and
+manual-only report uploads. Existing 25 MiB log archives remain intact.
+
+Answer-related handlers remain identical to the supplied v1.2.6 baseline.
+The remote updater source and original supplied baseline files remain intact.
+No unsupported claim of lower overall CPU/RAM is made: proxy contexts and native
+groups add functionality; real workload resource use depends on page count.
+
+LIMITATIONS
+Public proxy availability is intermittent. SOCKS4/5 credentials are unsupported.
+Native groups require a current Chromium-based browser; Edge 158 was tested.
+No real student-account workflow or installed production application was tested.

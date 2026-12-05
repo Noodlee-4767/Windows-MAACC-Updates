@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "product": "Mindspark Bot",
+  "version": "1.2.6",
+  "remote_update_protocol": 1,
+  "notes": "Windows: batch technical logging off the GUI thread, keep a bounded recent log in the live window, and rotate each active log at 25 MiB into a ZIP archive. Report uploads use a bounded recent excerpt without rewriting growing logs. Browser modes, tab limits, queue behavior, login, and answering remain unchanged.",
+  "pip_requirements": [
+    "playwright==1.57.0",
+    "openpyxl>=3.0",
+    "pillow>=9.0",
+    "requests>=2.31"
+  ],
+  "platforms": {
+    "windows": {
+      "entrypoint": "mindspark_bot.py",
+      "files": [
+        {
+          "archive_path": "platforms/windows/mindspark_bot.py",
+          "install_path": "mindspark_bot.py",
+          "sha256": "7e3c32f070633dda28d9ac72bdd4c64abe25b06efbd6cede98e2cf0844207cc2",
+          "size": 1377336
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "India location success does not override an invalid target TLS certificate.",
+    "Real Edge and SOCKS4 reject the untrusted localhost target, close the failed context, and retain the proxy cursor.",
+    "Allowed target loads and reloads automatically through its original SOCKS4 proxy.",
+    "IP verification keeps TLS validation while an allowed workflow page is open.",
+    "A different origin is blocked and the same proxy context is paused.",
+    "Disabling the setting restores strict target validation without rotating proxies."
+  ],
+  "scope": "Loopback-only TLS fixture; no trusted certificates installed; no student data."
+}

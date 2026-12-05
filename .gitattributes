@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+# Preserve the supplied baseline bytes, including original line endings.
+baseline/** -text
+*.msupdate binary
+*.exe binary
+*.zip binary

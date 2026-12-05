@@ -1,0 +1,12 @@
+{
+  "browser": "Microsoft Edge",
+  "version": "158.0.4370.33",
+  "passed": [
+    "Six concurrent allocations become native P1/P2 groups of three; actual SOCKS4 handshakes route both contexts through local proxy fixtures.",
+    "Actual status-error recovery replaces the tab inside its original context and native group; relog/reload keep the same SOCKS4 endpoint.",
+    "Paused proxy recovery fails closed without moving the tab to P2 or direct networking.",
+    "Whole-batch outage snapshot preserves original proxies for a reordered subset after every original tab is closed.",
+    "Direct mode creates P0 groups capped at three tabs, including a partial final group."
+  ],
+  "scope": "Loopback-only fixtures; synthetic India geolocation; no student logins or external proxy traffic."
+}

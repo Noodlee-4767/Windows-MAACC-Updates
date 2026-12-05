@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+test-output/
+
+# Generated downloads belong in GitHub Releases, not source commits.
+release/
+dist/
+build/
+*.exe
+*.msi
+*.msupdate
+*.zip
+
+# Local research, credentials, and application state.
+proxy-research-*/
+.env
+.env.*
+!.env.example
+proxy_config.json
+*.log

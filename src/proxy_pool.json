@@ -1,0 +1,167 @@
+[
+  {
+    "id": "IN-01",
+    "endpoint": "socks5://103.124.172.134:1080",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Haryana",
+    "expected_city": "Jhajjar",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:18:40.164055+00:00"
+  },
+  {
+    "id": "IN-02",
+    "endpoint": "socks4://122.15.255.229:60606",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Delhi",
+    "expected_city": "Delhi",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:45.670040+00:00"
+  },
+  {
+    "id": "IN-03",
+    "endpoint": "socks5://139.59.1.14:1080",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Karnataka",
+    "expected_city": "Bengaluru",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:18:20.692116+00:00"
+  },
+  {
+    "id": "IN-04",
+    "endpoint": "socks5://82.180.146.251:10800",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Maharashtra",
+    "expected_city": "Mumbai",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:18:22.751453+00:00"
+  },
+  {
+    "id": "IN-05",
+    "endpoint": "socks5://103.176.187.228:9090",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Maharashtra",
+    "expected_city": "Pune",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:18:33.964994+00:00"
+  },
+  {
+    "id": "IN-06",
+    "endpoint": "http://103.155.130.94:8080",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Maharashtra",
+    "expected_city": "Ausa",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:18:37.931110+00:00"
+  },
+  {
+    "id": "IN-07",
+    "endpoint": "socks4://103.143.8.126:51951",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Maharashtra",
+    "expected_city": "Mumbai",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:26.043167+00:00"
+  },
+  {
+    "id": "IN-08",
+    "endpoint": "socks4://103.155.131.38:1080",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Maharashtra",
+    "expected_city": "Beed",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:28.088018+00:00"
+  },
+  {
+    "id": "IN-09",
+    "endpoint": "socks4://103.197.32.205:5678",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Tamil Nadu",
+    "expected_city": "Perambalur",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:28.421058+00:00"
+  },
+  {
+    "id": "IN-10",
+    "endpoint": "socks4://103.97.94.22:4153",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Goa",
+    "expected_city": "Panjim",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:46.285615+00:00"
+  },
+  {
+    "id": "IN-11",
+    "endpoint": "socks4://45.116.114.37:5678",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Tamil Nadu",
+    "expected_city": "Salem",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:28:59.100608+00:00"
+  },
+  {
+    "id": "IN-12",
+    "endpoint": "socks4://45.117.29.137:10888",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Karnataka",
+    "expected_city": "Bengaluru",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:29:01.224431+00:00"
+  },
+  {
+    "id": "IN-13",
+    "endpoint": "socks4://103.137.148.253:1080",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Tamil Nadu",
+    "expected_city": "Sirkazhi",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:29:54.176684+00:00"
+  },
+  {
+    "id": "IN-14",
+    "endpoint": "socks4://103.196.7.38:4153",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Andhra Pradesh",
+    "expected_city": "Guntur",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:29:56.993559+00:00"
+  },
+  {
+    "id": "IN-15",
+    "endpoint": "socks4://103.143.214.77:5678",
+    "enabled": true,
+    "expected_country": "IN",
+    "expected_region": "Tamil Nadu",
+    "expected_city": "Salem",
+    "verification_status": "NOT_VERIFIED",
+    "last_success": null,
+    "research_checked_at": "2026-11-25T02:30:12.974413+00:00"
+  }
+]

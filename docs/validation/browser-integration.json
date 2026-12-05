@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "Hindi initialization and verified-tab skip",
+    "Scoped Friend Login popup; unrelated X untouched",
+    "Math initialization with real topic/progression clicks",
+    "Closed-page cleanup",
+    "Direct/proxied contexts coexist; tab switch retains proxy",
+    "Proxy failure pauses context; no direct retry"
+  ],
+  "proxy_geolocation": "Synthetic fixture; no real endpoint verified"
+}
