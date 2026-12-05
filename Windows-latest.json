@@ -3,7 +3,7 @@
   "product": "Mindspark Bot",
   "version": "1.2.9",
   "remote_update_protocol": 1,
-  "package_url": "https://raw.githubusercontent.com/Noodlee-4767/Windows-MAACC-Updates/main/MAACC_Bot_Windows_Update_v1.2.9_CertificateBypass_20261126.msupdate",
+  "package_url": "https://github.com/Noodlee-4767/Windows-MAACC-Updates/releases/download/v1.2.9/MAACC_Bot_Windows_Update_v1.2.9_CertificateBypass_20261126.msupdate",
   "sha256": "11f024590af7e33bc4a7741e88c02b42d6306926d05872100ab909addca0f75d",
   "size": 640687,
   "notes": "• Automatic Mindspark certificate bypass\n• Separate proxy group windows\n• Proxy retained during recovery\n• Site specific bypass setting\n• All answering handlers unchanged",

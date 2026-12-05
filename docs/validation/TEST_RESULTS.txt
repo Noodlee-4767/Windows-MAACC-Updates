@@ -1,0 +1,27 @@
+MINDSPARK BOT v1.2.9 - AUTOMATIC CERTIFICATE BYPASS
+26 November 2026
+
+40 regression tests passed, including 24 unchanged answering-handler ASTs,
+exact-origin matching, configuration migration and opt-out, and the original
+updater package verifier. See regression-results.txt.
+
+Real Microsoft Edge 158 browser checks passed:
+- Six certificate assertions: unrelated untrusted target rejected; failed
+  context closed without advancing the proxy; allowed origin loads/reloads;
+  IP-check TLS remains strict alongside an active bypass page; unrelated
+  origin blocked and original context paused; opt-out restores strict TLS.
+- Five proxy-group scenarios: native three-tab groups, actual SOCKS4 routing,
+  status-error replacement retaining context/group/proxy and receiving its own
+  certificate handler, paused-context protection, reordered batch recovery,
+  and P0 direct groups with a partial final group.
+- Six existing initialization/recovery scenarios remain successful.
+
+The TLS tests substitute a loopback origin for the allowed production origin.
+Unit tests separately assert that the production origin is exactly
+https://learn.mindspark.in:443, excluding other ports, subdomains and userinfo.
+No trusted certificate was installed. The fixture private key is public test
+material only and is not installed in the application package.
+
+All browser fixtures are local, with synthetic India geolocation responses.
+No production student-account workflow was executed. Public proxy availability
+is not guaranteed by these tests. The package was not installed or published.

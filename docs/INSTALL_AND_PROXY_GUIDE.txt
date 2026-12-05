@@ -1,0 +1,85 @@
+MINDSPARK BOT v1.2.9 - INDIA 15 / PROXY GROUPS
+Build: 20261126_ScopedCertificateBypass
+
+INSTALLATION
+1. Stop the bot and its launcher before applying the local update. Keep your
+   existing application backup, rosters, credentials, settings, queues and logs.
+2. Import MAACC_Bot_Windows_Update_v1.2.9_CertificateBypass_20261126.msupdate
+   through the existing local update mechanism. The original updater verifier
+   accepts this package. The launcher/installer itself was not supplied.
+3. If there is no local-import option, replace only the installed mindspark_bot.py
+   with release/mindspark_bot.py while the bot is stopped, using its actual
+   installation directory and existing Python environment.
+4. Start the bot through its original launcher. Use a current Microsoft Edge or
+   Chromium-based browser. Native tab groups were tested in Edge 158 on Windows.
+5. I.P = Same preserves direct networking, with P0 groups. Select I.P = Multiple
+   BEFORE opening workflow tabs to use the bundled proxies.
+
+BUNDLED PROXIES
+All fifteen requested endpoints are built into the single-file update. No manual
+copying of a JSON file is necessary. Their slots are enabled but the initial
+network mode remains Same. Settings > Proxy settings shows each P-number,
+endpoint, expected location and validation status.
+
+On first upgrade, empty legacy slots receive the bundled endpoints. Existing
+custom endpoints, credentials, enabled flags and the selected mode are retained.
+The migration runs once; later intentionally cleared slots stay cleared.
+Configuration is saved to %LOCALAPPDATA%/MindsparkBot/proxy_config.json.
+
+Supported: HTTP, HTTPS, unauthenticated SOCKS4 and SOCKS5. HTTP(S) credentials use
+Windows DPAPI; SOCKS credentials are unsupported. The supplied proxies have no
+credentials. They are public endpoints tested on 25 November, not guaranteed
+permanent services. Historical test results do not bypass the runtime check:
+each new proxied context must reach ipwho.is over HTTPS and report a public
+Indian exit IP. It must also load the Mindspark login URL with HTTP 200 and the
+expected host before workflow tabs open. Preflight JavaScript is disabled.
+
+AUTOMATIC CERTIFICATE BYPASS
+Enabled by default for https://learn.mindspark.in:443 only. A certificate error
+on that origin is automatically continued, including after recovery/relogin.
+Validation displays CERTIFICATE_BYPASSED when used; other origins and the IP
+lookup retain certificate checks. No system certificate is installed and no
+browser-wide ignore-certificate-errors flag is used. The assigned proxy stays
+unchanged. Unrelated TLS errors and other connection failures remain blocked.
+
+To disable: stop the workflow and browser, open Settings > Proxy settings,
+uncheck Automatic Mindspark certificate bypass, save, and restart. An existing
+explicit false setting is preserved on subsequent launches. Locations remain
+approximate. The bypass cannot fix an offline or blocked proxy.
+
+GROUPS AND RECOVERY
+P1 corresponds to IN-01, P2 to IN-02, through P15. A native group contains up to
+three tabs; the last group may contain fewer. Direct groups are labelled P0.
+After all fifteen proxies are allocated, additional groups reuse pool entries
+with the corresponding P-number. Multiple groups can therefore share a label.
+Groups share existing browser processes; there is no extra process per group.
+
+Reload, inactivity relog, session-expired replacement and status-error recovery
+reuse the original real browser context and proxy. Whole-batch Internet Down
+recovery snapshots each account's original page/context before closing the batch,
+so a reordered or reduced batch also retains its original connections. A closed
+native group may get a new browser-internal group ID but keeps its P-label and
+proxy. No direct fallback or automatic switch to another endpoint occurs for a
+failed/paused tab. Use Retry paused connections after correcting the problem.
+
+Changing the mode or editing a live pool requires stopping/restarting the bot.
+The tab-group helper runs only in the bot's temporary automation browser profile.
+It requests tabGroups permission only, has no background worker or content
+scripts, and performs no network requests. Personal browser profiles are unused.
+Native groups require Chromium extension-debugging support; unsupported or old
+browsers stop with an actionable error rather than starting an ungrouped workflow.
+Firefox is not supported for this grouped workflow.
+
+BUILD AND TEST
+python -m pip install -r requirements-dev.txt
+python tools/build_release.py
+python -m unittest discover -s tests -v
+python tests/browser_integration.py
+python tests/proxy_groups_integration.py
+python tests/certificate_integration.py
+python tools/finalize_artifacts.py
+
+Use the installed Microsoft Edge for the local browser integration tests. Tests
+use loopback fixtures and synthetic locations, never student credentials.
+Rollback: stop the application and restore its backed-up entrypoint. Keep the
+separate proxy configuration if returning to this build later.
